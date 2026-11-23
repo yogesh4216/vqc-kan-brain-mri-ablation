@@ -1,0 +1,97 @@
+fraction,seed,comparison,A,B,acc_A,acc_B,A_only_correct,B_only_correct,p_raw,p_holm,significant_holm
+0.1,0,"Quantum stage, RZ-KAN head",full_model,rzkan_no_vqc,0.847,0.892,24,69,5.052703540469839e-06,3.0316221242819034e-05,True
+0.1,0,"Quantum stage, MLP head",vqc_mlp,mlp_no_vqc,0.683,0.922,23,262,3.912214175250325e-45,3.12977134020026e-44,True
+0.1,0,RZ-KAN vs B-spline KAN,rzkan_no_vqc,spline_kan,0.892,0.84,81,29,1.158191566129369e-06,8.107340962905583e-06,True
+0.1,0,RZ-KAN vs MLP head,rzkan_no_vqc,mlp_no_vqc,0.892,0.922,20,50,0.0005279431738299794,0.0021117726953199176,True
+0.1,0,RZ-KAN vs linear head,rzkan_no_vqc,effnet_b0,0.892,0.907,38,53,0.14221324193638837,0.28442648387277675,False
+0.1,0,vs ResNet-50,rzkan_no_vqc,resnet50,0.892,0.892,45,45,0.9160510722818964,0.9160510722818964,False
+0.1,0,vs ConvNeXt-T,rzkan_no_vqc,convnext_tiny,0.892,0.914,27,49,0.01600220700343591,0.048006621010307726,True
+0.1,0,vs Swin-T,rzkan_no_vqc,swin_t,0.892,0.931,23,62,3.761215454543195e-05,0.00018806077272715975,True
+0.1,1,"Quantum stage, RZ-KAN head",full_model,rzkan_no_vqc,0.816,0.89,26,100,7.854714737085136e-11,6.283771789668109e-10,True
+0.1,1,"Quantum stage, MLP head",vqc_mlp,mlp_no_vqc,0.869,0.927,16,74,1.8744684504065423e-09,1.3121279152845797e-08,True
+0.1,1,RZ-KAN vs B-spline KAN,rzkan_no_vqc,spline_kan,0.89,0.906,48,64,0.15637572175964054,0.4691271652789216,False
+0.1,1,RZ-KAN vs MLP head,rzkan_no_vqc,mlp_no_vqc,0.89,0.927,29,66,0.00022116930736588202,0.0013270158441952922,True
+0.1,1,RZ-KAN vs linear head,rzkan_no_vqc,effnet_b0,0.89,0.898,39,47,0.45035134358487394,0.9007026871697479,False
+0.1,1,vs ResNet-50,rzkan_no_vqc,resnet50,0.89,0.862,75,47,0.01450670981454053,0.05802683925816212,False
+0.1,1,vs ConvNeXt-T,rzkan_no_vqc,convnext_tiny,0.89,0.882,67,59,0.5328840277868038,0.9007026871697479,False
+0.1,1,vs Swin-T,rzkan_no_vqc,swin_t,0.89,0.926,42,78,0.0013980746412115498,0.006990373206057749,True
+0.1,2,"Quantum stage, RZ-KAN head",full_model,rzkan_no_vqc,0.845,0.904,31,90,1.3441122945648904e-07,1.0752898356519123e-06,True
+0.1,2,"Quantum stage, MLP head",vqc_mlp,mlp_no_vqc,0.908,0.915,28,35,0.4496917979688908,0.8993835959377816,False
+0.1,2,RZ-KAN vs B-spline KAN,rzkan_no_vqc,spline_kan,0.904,0.889,58,43,0.1636040465811266,0.6544161863245064,False
+0.1,2,RZ-KAN vs MLP head,rzkan_no_vqc,mlp_no_vqc,0.904,0.915,40,51,0.29450739368010714,0.8835221810403214,False
+0.1,2,RZ-KAN vs linear head,rzkan_no_vqc,effnet_b0,0.904,0.933,20,49,0.0007494919228201782,0.004496951536921069,True
+0.1,2,vs ResNet-50,rzkan_no_vqc,resnet50,0.904,0.904,44,44,0.9151060344205056,0.9151060344205056,False
+0.1,2,vs ConvNeXt-T,rzkan_no_vqc,convnext_tiny,0.904,0.926,29,51,0.018881040156098833,0.09440520078049416,False
+0.1,2,vs Swin-T,rzkan_no_vqc,swin_t,0.904,0.941,23,60,7.765853603033338e-05,0.0005436097522123337,True
+0.25,0,"Quantum stage, RZ-KAN head",full_model,rzkan_no_vqc,0.885,0.96,8,83,8.6751211653879e-15,6.94009693231032e-14,True
+0.25,0,"Quantum stage, MLP head",vqc_mlp,mlp_no_vqc,0.885,0.95,16,81,8.127834633210448e-11,5.689484243247313e-10,True
+0.25,0,RZ-KAN vs B-spline KAN,rzkan_no_vqc,spline_kan,0.96,0.947,25,12,0.04851973828025081,0.29111842968150486,False
+0.25,0,RZ-KAN vs MLP head,rzkan_no_vqc,mlp_no_vqc,0.96,0.95,25,15,0.15472892348537437,0.43725830483466577,False
+0.25,0,RZ-KAN vs linear head,rzkan_no_vqc,effnet_b0,0.96,0.956,17,13,0.583882420770365,0.583882420770365,False
+0.25,0,vs ResNet-50,rzkan_no_vqc,resnet50,0.96,0.948,26,14,0.08199032100038259,0.40995160500191297,False
+0.25,0,vs ConvNeXt-T,rzkan_no_vqc,convnext_tiny,0.96,0.971,14,25,0.10931457620866644,0.43725830483466577,False
+0.25,0,vs Swin-T,rzkan_no_vqc,swin_t,0.96,0.971,17,28,0.13603712811414423,0.43725830483466577,False
+0.25,1,"Quantum stage, RZ-KAN head",full_model,rzkan_no_vqc,0.937,0.965,17,45,0.0006058018737316812,0.004240613116121768,True
+0.25,1,"Quantum stage, MLP head",vqc_mlp,mlp_no_vqc,0.928,0.958,16,46,0.00023050182794642757,0.0018440146235714206,True
+0.25,1,RZ-KAN vs B-spline KAN,rzkan_no_vqc,spline_kan,0.965,0.942,38,15,0.002511666263022618,0.015069997578135708,True
+0.25,1,RZ-KAN vs MLP head,rzkan_no_vqc,mlp_no_vqc,0.965,0.958,22,15,0.32393984559853134,1.0,False
+0.25,1,RZ-KAN vs linear head,rzkan_no_vqc,effnet_b0,0.965,0.962,17,14,0.7194375444233914,1.0,False
+0.25,1,vs ResNet-50,rzkan_no_vqc,resnet50,0.965,0.96,27,22,0.5677091661973526,1.0,False
+0.25,1,vs ConvNeXt-T,rzkan_no_vqc,convnext_tiny,0.965,0.966,19,20,1.0,1.0,False
+0.25,1,vs Swin-T,rzkan_no_vqc,swin_t,0.965,0.959,23,17,0.42919530044034926,1.0,False
+0.25,2,"Quantum stage, RZ-KAN head",full_model,rzkan_no_vqc,0.959,0.975,11,27,0.014961017675175686,0.07480508837587843,False
+0.25,2,"Quantum stage, MLP head",vqc_mlp,mlp_no_vqc,0.778,0.967,15,204,5.6281680208661064e-37,4.502534416692885e-36,True
+0.25,2,RZ-KAN vs B-spline KAN,rzkan_no_vqc,spline_kan,0.975,0.951,33,9,0.00038673078590555917,0.0027071155013389143,True
+0.25,2,RZ-KAN vs MLP head,rzkan_no_vqc,mlp_no_vqc,0.975,0.967,16,8,0.15158963203430176,0.606358528137207,False
+0.25,2,RZ-KAN vs linear head,rzkan_no_vqc,effnet_b0,0.975,0.97,17,12,0.4576140668763148,1.0,False
+0.25,2,vs ResNet-50,rzkan_no_vqc,resnet50,0.975,0.958,29,12,0.012462158294540357,0.07477294976724214,False
+0.25,2,vs ConvNeXt-T,rzkan_no_vqc,convnext_tiny,0.975,0.972,21,18,0.7487740417065472,1.0,False
+0.25,2,vs Swin-T,rzkan_no_vqc,swin_t,0.975,0.977,12,14,0.8445192674729399,1.0,False
+0.5,0,"Quantum stage, RZ-KAN head",full_model,rzkan_no_vqc,0.902,0.984,5,87,3.0447841041915794e-17,2.4358272833532635e-16,True
+0.5,0,"Quantum stage, MLP head",vqc_mlp,mlp_no_vqc,0.974,0.979,9,14,0.4048728942871094,1.0,False
+0.5,0,RZ-KAN vs B-spline KAN,rzkan_no_vqc,spline_kan,0.984,0.972,16,4,0.01181793212890625,0.08272552490234375,False
+0.5,0,RZ-KAN vs MLP head,rzkan_no_vqc,mlp_no_vqc,0.984,0.979,11,6,0.332305908203125,1.0,False
+0.5,0,RZ-KAN vs linear head,rzkan_no_vqc,effnet_b0,0.984,0.978,12,6,0.237884521484375,1.0,False
+0.5,0,vs ResNet-50,rzkan_no_vqc,resnet50,0.984,0.977,15,8,0.21003961563110352,1.0,False
+0.5,0,vs ConvNeXt-T,rzkan_no_vqc,convnext_tiny,0.984,0.984,11,11,1.0,1.0,False
+0.5,0,vs Swin-T,rzkan_no_vqc,swin_t,0.984,0.986,7,9,0.803619384765625,1.0,False
+0.5,1,"Quantum stage, RZ-KAN head",full_model,rzkan_no_vqc,0.955,0.976,10,31,0.0017872890369872703,0.012511023258910892,True
+0.5,1,"Quantum stage, MLP head",vqc_mlp,mlp_no_vqc,0.956,0.984,5,33,1.1869108950055818e-05,9.495287160044654e-05,True
+0.5,1,RZ-KAN vs B-spline KAN,rzkan_no_vqc,spline_kan,0.976,0.972,14,10,0.5412561893463135,1.0,False
+0.5,1,RZ-KAN vs MLP head,rzkan_no_vqc,mlp_no_vqc,0.976,0.984,5,13,0.09625244140625,0.48126220703125,False
+0.5,1,RZ-KAN vs linear head,rzkan_no_vqc,effnet_b0,0.976,0.981,7,12,0.359283447265625,1.0,False
+0.5,1,vs ResNet-50,rzkan_no_vqc,resnet50,0.976,0.979,12,15,0.7003113729368903,1.0,False
+0.5,1,vs ConvNeXt-T,rzkan_no_vqc,convnext_tiny,0.976,0.985,6,15,0.0783538818359375,0.470123291015625,False
+0.5,1,vs Swin-T,rzkan_no_vqc,swin_t,0.976,0.982,9,15,0.30745625495910645,1.0,False
+0.5,2,"Quantum stage, RZ-KAN head",full_model,rzkan_no_vqc,0.966,0.983,6,23,0.0029671058986476154,0.020769741290533307,True
+0.5,2,"Quantum stage, MLP head",vqc_mlp,mlp_no_vqc,0.905,0.978,6,79,5.741690115274695e-15,4.593352092219756e-14,True
+0.5,2,RZ-KAN vs B-spline KAN,rzkan_no_vqc,spline_kan,0.983,0.97,17,4,0.007197380065917969,0.04318428039550781,True
+0.5,2,RZ-KAN vs MLP head,rzkan_no_vqc,mlp_no_vqc,0.983,0.978,11,6,0.332305908203125,1.0,False
+0.5,2,RZ-KAN vs linear head,rzkan_no_vqc,effnet_b0,0.983,0.983,6,6,1.0,1.0,False
+0.5,2,vs ResNet-50,rzkan_no_vqc,resnet50,0.983,0.978,12,7,0.359283447265625,1.0,False
+0.5,2,vs ConvNeXt-T,rzkan_no_vqc,convnext_tiny,0.983,0.984,10,11,1.0,1.0,False
+0.5,2,vs Swin-T,rzkan_no_vqc,swin_t,0.983,0.98,15,12,0.7003113729368903,1.0,False
+1.0,0,"Quantum stage, RZ-KAN head",full_model,rzkan_no_vqc,0.99,0.992,2,4,0.6875,1.0,False
+1.0,0,"Quantum stage, MLP head",vqc_mlp,mlp_no_vqc,0.988,0.993,0,5,0.0625,0.5,False
+1.0,0,RZ-KAN vs B-spline KAN,rzkan_no_vqc,spline_kan,0.992,0.988,8,4,0.3876953125,1.0,False
+1.0,0,RZ-KAN vs MLP head,rzkan_no_vqc,mlp_no_vqc,0.992,0.993,3,4,1.0,1.0,False
+1.0,0,RZ-KAN vs linear head,rzkan_no_vqc,effnet_b0,0.992,0.993,3,4,1.0,1.0,False
+1.0,0,vs ResNet-50,rzkan_no_vqc,resnet50,0.992,0.994,2,4,0.6875,1.0,False
+1.0,0,vs ConvNeXt-T,rzkan_no_vqc,convnext_tiny,0.992,0.992,6,6,1.0,1.0,False
+1.0,0,vs Swin-T,rzkan_no_vqc,swin_t,0.992,0.994,3,5,0.7265625,1.0,False
+1.0,1,"Quantum stage, RZ-KAN head",full_model,rzkan_no_vqc,0.975,0.991,3,19,0.0008554458618164062,0.00684356689453125,True
+1.0,1,"Quantum stage, MLP head",vqc_mlp,mlp_no_vqc,0.982,0.99,6,14,0.11531829833984375,0.8072280883789062,False
+1.0,1,RZ-KAN vs B-spline KAN,rzkan_no_vqc,spline_kan,0.991,0.985,9,3,0.14599609375,0.8759765625,False
+1.0,1,RZ-KAN vs MLP head,rzkan_no_vqc,mlp_no_vqc,0.991,0.99,6,5,1.0,1.0,False
+1.0,1,RZ-KAN vs linear head,rzkan_no_vqc,effnet_b0,0.991,0.992,4,5,1.0,1.0,False
+1.0,1,vs ResNet-50,rzkan_no_vqc,resnet50,0.991,0.992,3,4,1.0,1.0,False
+1.0,1,vs ConvNeXt-T,rzkan_no_vqc,convnext_tiny,0.991,0.995,3,7,0.34375,1.0,False
+1.0,1,vs Swin-T,rzkan_no_vqc,swin_t,0.991,0.987,7,3,0.34375,1.0,False
+1.0,2,"Quantum stage, RZ-KAN head",full_model,rzkan_no_vqc,0.987,0.992,5,10,0.30175781249999994,1.0,False
+1.0,2,"Quantum stage, MLP head",vqc_mlp,mlp_no_vqc,0.987,0.994,5,12,0.143463134765625,1.0,False
+1.0,2,RZ-KAN vs B-spline KAN,rzkan_no_vqc,spline_kan,0.992,0.989,5,2,0.453125,1.0,False
+1.0,2,RZ-KAN vs MLP head,rzkan_no_vqc,mlp_no_vqc,0.992,0.994,4,6,0.75390625,1.0,False
+1.0,2,RZ-KAN vs linear head,rzkan_no_vqc,effnet_b0,0.992,0.998,1,7,0.0703125,0.5625,False
+1.0,2,vs ResNet-50,rzkan_no_vqc,resnet50,0.992,0.99,6,4,0.75390625,1.0,False
+1.0,2,vs ConvNeXt-T,rzkan_no_vqc,convnext_tiny,0.992,0.995,3,6,0.5078125,1.0,False
+1.0,2,vs Swin-T,rzkan_no_vqc,swin_t,0.992,0.993,4,5,1.0,1.0,False

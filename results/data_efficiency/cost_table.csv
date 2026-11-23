@@ -1,0 +1,10 @@
+config,total_params_M,train_min_mean
+full_model,4.01,11.22
+vqc_mlp,4.01,11.1
+rzkan_no_vqc,4.01,8.31
+spline_kan,4.01,8.3
+mlp_no_vqc,4.01,8.32
+effnet_b0,4.01,8.3
+resnet50,23.52,17.08
+convnext_tiny,27.82,28.81
+swin_t,27.52,21.82

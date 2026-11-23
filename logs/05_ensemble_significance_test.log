@@ -1,0 +1,30 @@
+63.5s 17 === Auto-detected checkpoint locations ===
+63.5s 18 ABLATION_CHECKPOINT_DIR   = /kaggle/input/datasets/yogeshm4216/ablation-result-rz-kan/ablation_checkpoints  (auto-detected)
+63.5s 19 FULL_MODEL_CHECKPOINT_DIR = /kaggle/input/models/yogeshm4216/fold-5/other/default/1/ablation_checkpoints  (auto-detected)
+63.5s 21 (all datasets currently attached as input: ['datasets', 'models'])
+69.9s 22 Classes: ['glioma', 'meningioma', 'no_tumor', 'pituitary']
+69.9s 23 Held-out test set: 1000 images
+70.1s 24 === Checkpoint directory check ===
+70.1s 25 [ABLATION_CHECKPOINT_DIR] /kaggle/input/datasets/yogeshm4216/ablation-result-rz-kan/ablation_checkpoints contains 15 file(s): ['rzkan_no_vqc_fold_1.pth', 'rzkan_no_vqc_fold_2.pth', 'rzkan_no_vqc_fold_3.pth', 'rzkan_no_vqc_fold_4.pth', 'rzkan_no_vqc_fold_5.pth', 'spline_kan_fold_1.pth', 'spline_kan_fold_2.pth', 'spline_kan_fold_3.pth', 'spline_kan_fold_4.pth', 'spline_kan_fold_5.pth'] ...
+70.1s 26 [FULL_MODEL_CHECKPOINT_DIR] /kaggle/input/models/yogeshm4216/fold-5/other/default/1/ablation_checkpoints contains 5 file(s): ['full_model_fold_1.pth', 'full_model_fold_2.pth', 'full_model_fold_3.pth', 'full_model_fold_4.pth', 'full_model_fold_5.pth']
+70.1s 29 --- Running inference for: full_model ---
+70.1s 30 Downloading: "https://download.pytorch.org/models/efficientnet_b0_rwightman-7f5810bc.pth" to /root/.cache/torch/hub/checkpoints/efficientnet_b0_rwightman-7f5810bc.pth
+92.0s 190 full_model: 5/5 folds loaded, acc=99.00%, macro_f1=0.9892, errors=10/1000
+92.0s 192 --- Running inference for: spline_kan ---
+109.6s 318 spline_kan: 5/5 folds loaded, acc=99.60%, macro_f1=0.9961, errors=4/1000
+109.6s 320 --- Running inference for: vqc_mlp ---
+129.2s 464 vqc_mlp: 5/5 folds loaded, acc=99.50%, macro_f1=0.9949, errors=5/1000
+129.2s 466 --- Running inference for: rzkan_no_vqc ---
+147.2s 597 rzkan_no_vqc: 5/5 folds loaded, acc=99.70%, macro_f1=0.9970, errors=3/1000
+147.2s 599 Configurations with usable predictions: ['full_model', 'spline_kan', 'vqc_mlp', 'rzkan_no_vqc']
+147.3s 600 Saved per-sample predictions to /kaggle/working/per_sample_predictions.csv
+147.3s 602 === Pairwise McNemar's test results (paired, per-sample) ===
+147.3s 604 config_a     config_b  a_only_correct  b_only_correct  n_discordant      test_type  statistic  p_value  significant_at_0.05
+147.3s 605 full_model   spline_kan               0               6             6 exact binomial        0.0 0.031250                 True
+147.3s 606 full_model      vqc_mlp               0               5             5 exact binomial        0.0 0.062500                False
+147.3s 607 full_model rzkan_no_vqc               0               7             7 exact binomial        0.0 0.015625                 True
+147.3s 608 spline_kan      vqc_mlp               1               0             1 exact binomial        0.0 1.000000                False
+147.3s 609 spline_kan rzkan_no_vqc               0               1             1 exact binomial        0.0 1.000000                False
+147.3s 610 vqc_mlp rzkan_no_vqc               0               2             2 exact binomial        0.0 0.500000                False
+147.3s 612 Saved to /kaggle/working/mcnemar_significance_results.csv
+147.3s 614 2 of 6 pairwise comparisons are significant at p<0.05.

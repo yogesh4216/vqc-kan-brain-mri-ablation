@@ -1,0 +1,7 @@
+config_a,config_b,a_only_correct,b_only_correct,n_discordant,p_exact,prespecified,p_holm_prespecified
+full_model,spline_kan,0,6,6,0.03125,True,0.0625
+full_model,vqc_mlp,0,5,5,0.0625,True,0.0625
+full_model,rzkan_no_vqc,0,7,7,0.015625,True,0.0469
+spline_kan,vqc_mlp,1,0,1,1.0,False,
+spline_kan,rzkan_no_vqc,0,1,1,1.0,False,
+vqc_mlp,rzkan_no_vqc,0,2,2,0.5,False,

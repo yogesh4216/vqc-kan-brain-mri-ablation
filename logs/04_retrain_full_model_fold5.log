@@ -1,0 +1,48 @@
+39.4s 17 Existing full_model checkpoints found at: /kaggle/input/datasets/yogeshm4216/full-model-rz-kan/ablation_checkpoints
+48.8s 18 Classes: ['glioma', 'meningioma', 'no_tumor', 'pituitary']
+48.8s 19 Training pool: 5000 images
+48.8s 20 Held-out test set: 1000 images
+50.0s 21 Copied existing checkpoints for folds [1, 2, 3, 4] into /kaggle/working/ablation_checkpoints
+50.0s 22 Fold 5 will be trained fresh below.
+50.0s 24 Downloading: "https://download.pytorch.org/models/efficientnet_b0_rwightman-7f5810bc.pth" to /root/.cache/torch/hub/checkpoints/efficientnet_b0_rwightman-7f5810bc.pth
+91.6s 284 [full_model] fold 5 (retrain) epoch 1/20 - train_loss: 1.1333 - val_acc: 77.50% - val_macro_f1: 0.7696
+125.8s 538 [full_model] fold 5 (retrain) epoch 2/20 - train_loss: 0.8475 - val_acc: 86.80% - val_macro_f1: 0.8677
+159.9s 792 [full_model] fold 5 (retrain) epoch 3/20 - train_loss: 0.6361 - val_acc: 87.00% - val_macro_f1: 0.8698
+194.7s 1046 [full_model] fold 5 (retrain) epoch 4/20 - train_loss: 0.5206 - val_acc: 88.40% - val_macro_f1: 0.8849
+229.8s 1300 [full_model] fold 5 (retrain) epoch 5/20 - train_loss: 0.4451 - val_acc: 91.50% - val_macro_f1: 0.9122
+272.4s 1554 [full_model] fold 5 (retrain) epoch 6/20 - train_loss: 0.3471 - val_acc: 90.70% - val_macro_f1: 0.9070
+307.2s 1808 [full_model] fold 5 (retrain) epoch 7/20 - train_loss: 0.3012 - val_acc: 94.60% - val_macro_f1: 0.9464
+343.1s 2062 [full_model] fold 5 (retrain) epoch 8/20 - train_loss: 0.2588 - val_acc: 93.30% - val_macro_f1: 0.9310
+377.9s 2316 [full_model] fold 5 (retrain) epoch 9/20 - train_loss: 0.1927 - val_acc: 95.30% - val_macro_f1: 0.9539
+412.5s 2570 [full_model] fold 5 (retrain) epoch 10/20 - train_loss: 0.1391 - val_acc: 96.80% - val_macro_f1: 0.9678
+446.7s 2824 [full_model] fold 5 (retrain) epoch 11/20 - train_loss: 0.1185 - val_acc: 97.40% - val_macro_f1: 0.9740
+481.4s 3078 [full_model] fold 5 (retrain) epoch 12/20 - train_loss: 0.1012 - val_acc: 98.30% - val_macro_f1: 0.9830
+515.9s 3332 [full_model] fold 5 (retrain) epoch 13/20 - train_loss: 0.0857 - val_acc: 97.90% - val_macro_f1: 0.9792
+550.2s 3586 [full_model] fold 5 (retrain) epoch 14/20 - train_loss: 0.0683 - val_acc: 97.60% - val_macro_f1: 0.9766
+584.8s 3840 [full_model] fold 5 (retrain) epoch 15/20 - train_loss: 0.0516 - val_acc: 98.10% - val_macro_f1: 0.9806
+619.6s 4094 [full_model] fold 5 (retrain) epoch 16/20 - train_loss: 0.0562 - val_acc: 98.30% - val_macro_f1: 0.9827
+654.1s 4348 [full_model] fold 5 (retrain) epoch 17/20 - train_loss: 0.0445 - val_acc: 98.80% - val_macro_f1: 0.9879
+688.8s 4602 [full_model] fold 5 (retrain) epoch 18/20 - train_loss: 0.0446 - val_acc: 98.90% - val_macro_f1: 0.9887
+723.5s 4856 [full_model] fold 5 (retrain) epoch 19/20 - train_loss: 0.0377 - val_acc: 99.00% - val_macro_f1: 0.9897
+757.9s 5110 [full_model] fold 5 (retrain) epoch 20/20 - train_loss: 0.0366 - val_acc: 98.90% - val_macro_f1: 0.9887
+757.9s 5111 [full_model] fold 5 (retrain) best val macro F1: 0.9897 -> saved to /kaggle/working/ablation_checkpoints/full_model_fold_5.pth
+757.9s 5113 === Fold 5 comparison ===
+757.9s 5114 Previous (weak) run: 0.9734
+757.9s 5115 This retrain:        0.9897
+757.9s 5116 -> Improved. Now in line with the other folds (0.9862-0.9941).
+784.2s 5118 --- full_model: 5-model soft-voting ensemble on held-out test set ---
+784.2s 5119 Accuracy:        99.00%
+784.2s 5120 Macro Precision: 0.9872
+784.2s 5121 Macro Recall:    0.9913
+784.2s 5122 Macro F1:        0.9892
+784.2s 5123 Weighted F1:     0.9900
+784.2s 5124 Mean AUC (OvR):  0.9995
+784.2s 5125 precision    recall  f1-score   support
+784.2s 5127 glioma       1.00      0.99      0.99       254
+784.2s 5128 meningioma       0.99      0.98      0.99       306
+784.2s 5129 no_tumor       0.97      1.00      0.98       140
+784.2s 5130 pituitary       0.99      1.00      1.00       300
+784.2s 5132 accuracy                           0.99      1000
+784.2s 5133 macro avg       0.99      0.99      0.99      1000
+784.2s 5134 weighted avg       0.99      0.99      0.99      1000
+784.2s 5137 Saved combined ablation results (now including full_model) to /kaggle/working/ablation_results.csv

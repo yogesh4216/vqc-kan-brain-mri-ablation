@@ -1,0 +1,5 @@
+config,folds,test_accuracy,test_macro_f1,n_errors
+full_model,5,0.99,0.9892,10
+spline_kan,5,0.996,0.9961,4
+vqc_mlp,5,0.995,0.9949,5
+rzkan_no_vqc,5,0.997,0.997,3
