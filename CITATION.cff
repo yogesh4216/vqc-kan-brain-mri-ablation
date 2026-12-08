@@ -1,9 +1,19 @@
 cff-version: 1.2.0
 message: "If you use this code or these results, please cite the paper below."
-title: "Code and results for: Do Variational Quantum Layers and Kolmogorov-Arnold Heads Help Brain-Tumour MRI Classification? A Controlled Data-Efficiency Study on BRISC 2025"
+title: "Code and results for: Do variational quantum layers and Kolmogorov–Arnold heads help brain-tumour MRI classification? A controlled data-efficiency study on BRISC 2025"
 authors:
-  - family-names: "M"
+  - family-names: "Muralidharan"
     given-names: "Yogesh"
+    orcid: "https://orcid.org/0009-0009-6529-6010"
+    affiliation: "Chennai Institute of Technology"
+  - family-names: "Pavithra"
+    given-names: "S."
+    affiliation: "Chennai Institute of Technology"
+  - family-names: "S"
+    given-names: "Vinurajkumar"
+    affiliation: "Chennai Institute of Technology"
+  - family-names: "T S"
+    given-names: "Arulananth"
     affiliation: "Chennai Institute of Technology"
 license: MIT
 repository-code: "https://github.com/yogesh4216/vqc-kan-brain-mri-ablation"
