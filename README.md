@@ -2,7 +2,7 @@
 
 Code and results for the paper:
 
-> Yogesh M *[and co-authors]*. **Do Variational Quantum Layers and Kolmogorov–Arnold Heads Help Brain-Tumour MRI Classification? A Controlled Data-Efficiency Study on BRISC 2025.** *[Journal, year — to be added]*
+> Yogesh Muralidharan, S. Pavithra, Vinurajkumar S, Arulananth T S. **Do Variational Quantum Layers and Kolmogorov–Arnold Heads Help Brain-Tumour MRI Classification? A Controlled Data-Efficiency Study on BRISC 2025.** *[Journal, year — to be added]*
 
 The study compares an EfficientNet-B0 backbone with six classification heads that differ in one component at a time (a 4-qubit variational quantum circuit, a Radial Zernike KAN head, a B-spline KAN head, an MLP head, a linear head), plus three independently retrained baselines (ResNet-50, ConvNeXt-T, Swin-T), at 10/25/50/100% of the training data with three seeds each (108 runs), and with full-data five-fold ensembles. All differences are tested with paired McNemar tests and Holm correction.
 
